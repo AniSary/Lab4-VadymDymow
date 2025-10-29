@@ -68,3 +68,63 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+---
+
+## How to run this project locally (Windows PowerShell)
+
+Prerequisites:
+- Node.js and npm installed (Node >= 14 recommended). Check with `node -v` and `npm -v`.
+
+Steps to run in development and open in Google Chrome:
+
+1. Open PowerShell and change into the project folder:
+
+```powershell
+cd "c:\Users\dymow\Desktop\Lab4\myapp"
+```
+
+2. Install dependencies (only needed once or when package.json changes):
+
+```powershell
+npm install
+```
+
+3. Start the dev server:
+
+```powershell
+npm start
+```
+
+This starts the app on http://localhost:3000 by default. To open it in Google Chrome automatically run (in PowerShell):
+
+```powershell
+start chrome "http://localhost:3000"
+```
+
+If the port is occupied, Create React App will prompt to use another port.
+
+### Running tests
+
+Run the test suite once (non-interactive):
+
+```powershell
+npm test -- --watchAll=false
+```
+
+### Build for production
+
+To create an optimized production build:
+
+```powershell
+npm run build
+```
+
+You can then serve the `build` folder with any static hosting (GitHub Pages, Firebase Hosting, Netlify, etc.). If you'd like, I can add a deployment script for GitHub Pages or Firebase.
+
+---
+
+Notes about the Character Creator demo:
+- The character creator UI is in `src/App.js` and uses simple SVG avatars stored in `public/images`.
+- Use the form to select class, enter a name, distribute 10 attribute points, pick an avatar, and click "Generate" to see a modal summary.
+
